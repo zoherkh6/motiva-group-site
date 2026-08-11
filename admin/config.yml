@@ -37,7 +37,7 @@ collections:
             widget: "list"
             summary: "{{fields.title_en}}"
             fields:
-              - {label: "Category", name: "category", widget: "select", options: ["web","mobile","design","it","social","printing"]}
+              - {label: "Category", name: "category", widget: "select", options: ["web","mobile","design","it","social","printing","photography","document_scanning"]}
               - {label: "Main Image", name: "image", widget: "image", required: true}
               - label: "Gallery Images (optional)"
                 name: "gallery"
